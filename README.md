@@ -31,7 +31,7 @@
 [app.js](https://github.com/samu126-HU/diaklista-m/blob/main/resources/js/app.js)
 
     import  './students';
-    < saját fájlt amit az api.js mellé készítesz beimportálni
+    < saját fájlt amit az app.js mellé készítesz beimportálni
 [students.js](https://github.com/samu126-HU/diaklista-m/blob/main/resources/js/students.js)
 fájlban található az összes funkció ami keresés/hozzáadás/szerkesztéshez kell, minden ami html pedig:
 [welcome.blade.php](https://github.com/samu126-HU/diaklista-m/blob/main/resources/views/welcome.blade.php)
